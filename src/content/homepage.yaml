@@ -1,162 +1,113 @@
-# ──────────────────────────────────────────────────────────────
-# Homepage content — jasminemote.com
-# Edit this file to update the text on the homepage.
-# Commit your changes and the site will rebuild automatically.
-#
-# ── Formatting tags you can use in any text field ─────────────
-#
-#   Italic:   <em>word</em>
-#   Bold:     <strong>word</strong>
-#   Link:     <a href="https://example.com">link text</a>
-#
-#   Avoid underlining — on the web, underline = link, which
-#   confuses readers. Use bold or italic for emphasis instead.
-#
-# ── A note on the "&" character ───────────────────────────────
-#
-#   Write "&" normally in plain text fields (tags, list items,
-#   labels). The site handles the conversion automatically.
-#
-#   In fields that use formatting tags — like bio, body text,
-#   and headlines — write "&amp;" instead of "&" if you need
-#   an ampersand, otherwise the page may not render correctly.
-#   Most of those fields don't have ampersands, so this
-#   probably won't come up.
-#
-# ──────────────────────────────────────────────────────────────
-
-
-# ── Headshot ──────────────────────────────────────────────────
-# To update the photo: drop the new file into public/ and update
-# the path below. Used in the hero section (desktop only).
 photo:
-  src: "/jasmine-headshot.png"
-  alt: "Jasmine Mote, PhD"
-
-
-# ── Hero ──────────────────────────────────────────────────────
+  src: /jasmine-headshot.png
+  alt: Jasmine Mote, PhD
 hero:
-  eyebrow: "Clinical Psychologist · Researcher · Writer"
-  headline: "Helping people understand the science of how they feel."
+  eyebrow: Clinical Psychologist · Researcher · Writer
+  headline: Helping people understand the science of how they feel.
   bio: >-
     I'm a clinical psychologist, researcher at Boston University, and therapist
-    in the Boston area. I write <em>Mental Healthy</em> — a newsletter on the science
-    of mental health for parents and people navigating real life.
-
-
-# ── Credential cards (2×2 grid below hero, all screen sizes) ──
+    in the Boston area. I write <em>Mental Healthy</em> — a newsletter on the
+    science of mental health for parents and people navigating real life.
 credentials:
-  - icon: "📬"
-    label: "Mental Healthy Newsletter"
-    sub: "Mental health science on parenting & everything else  — Substack"
-    url: "https://jasminemote.substack.com"
+  - label: Mental Healthy Newsletter
+    sub: Mental health science on parenting & everything else  — Substack
+    url: https://jasminemote.substack.com
     external: true
-  - icon: "🛋"
-    label: "Therapy — Cambridge Psychology Group"
-    sub: "Mood, anxiety, OCD, psychosis, perinatal mental health, life transitions"
-    url: "/therapy/"
+    icon: 📬
+  - label: Therapy — Cambridge Psychology Group
+    sub: Mood, anxiety, OCD, psychosis, perinatal mental health, life transitions
+    url: /therapy/
     external: false
-  - icon: "🔬"
-    label: "Research — Boston University"
-    sub: "AMP Lab · 30+ peer-reviewed publications"
-    url: "/research/"
+    icon: 🛋
+  - label: Research — Boston University
+    sub: AMP Lab · 30+ peer-reviewed publications
+    url: /research/
     external: false
-  - icon: "✍️"
-    label: "Writing — Scientific American & more"
-    sub: "Science of Parenting series + press & interviews"
-    url: "/writing/"
+    icon: 🔬
+  - label: Writing — Scientific American & more
+    sub: Science of Parenting series + press & interviews
+    url: /writing/
     external: false
-
-
-# ── Newsletter section ────────────────────────────────────────
+    icon: ✍️
 newsletter:
   intro: >-
-    When I became a parent, I did what my training as a researcher and clinician taught me to do: 
-    I turned to the science to better understand myself, my kids, and this new life. 
-    <em>Mental Healthy</em> is a journey through the science of pregnancy, parenting, and everything in between. 
-
-
-# ── About section ─────────────────────────────────────────────
+    When I became a parent, I did what my training as a researcher and clinician
+    taught me to do:  I turned to the science to better understand myself, my
+    kids, and this new life.  <em>Mental Healthy</em> is a journey through the
+    science of pregnancy, parenting, and everything in between. 
 about:
-  # Credential items shown in the right column of the About section.
-  # Each item has a label (small caps category), value (main text), and sub (detail line).
-  credentials:
-    - label: "Affiliation"
-      value: "Boston University"
-      sub: "Research Asst. Professor · AMP Lab"
-    - label: "Practice"
-      value: "Cambridge Psychology Group"
-      sub: "Licensed Clinical Psychologist"
-    - label: "Research"
-      value: "30+ Publications"
-      sub: "Peer-reviewed · Emotion & social connection"
-    - label: "Writing"
-      value: "Mental Healthy"
-      sub: "Newsletter on Substack"
   pullquote: >-
-    "My mission is to provide evidence-based answers as to how we can live emotionally rich, less lonely lives."  
+    "My mission is to provide evidence-based answers as to how we can live
+    emotionally rich, less lonely lives."  
   body:
     - >-
-      I'm a licensed clinical psychologist, researcher, and writer based in the Boston
-      area. My work sits at the intersection of science and lived experience — in my
-      research lab, my therapy practice, and on the page.
+      I'm a licensed clinical psychologist, researcher, and writer based in the
+      Boston area. My work sits at the intersection of science and lived
+      experience — in my research lab, my therapy practice, and on the page.
     - >-
-      As a Research Assistant Professor at Boston University's Approach Motivation and Participation Lab, I study the
-      emotional and social experiences of people living with serious mental illness. As
-      a therapist at Cambridge Psychology Group, I work with adults navigating concerns around mood, anxiety,
-      OCD, perinatal mental health, and major life transitions.
+      As a researcher in Boston University's Approach Motivation and
+      Participation Lab, I study the emotional and social experiences of people
+      living with serious mental illness. As a therapist at Cambridge Psychology
+      Group, I work with adults navigating concerns around mood, anxiety, OCD,
+      perinatal mental health, and major life transitions.
     - >-
-      When I'm not with a client or in the lab, you can find me binge-watching too much TV, having nerdy conversations about movies,
-      baking, or spending time with friends and family. I live in Somerville, MA with my husband, three kids, cat, and dog. 
+      When I'm not with a client or in the lab, you can find me binge-watching
+      too much TV, having nerdy conversations about movies, baking, or spending
+      time with friends and family. I live in Somerville, MA with my husband,
+      three kids, cat, and dog. 
   tags:
-    - "Perinatal mental health"
-    - "Mood disorders"
-    - "Psychosis"
-    - "Anxiety"
-    - "OCD"
-    - "Perfectionism"
-    - "LGBTQIA+ affirmative"
-    - "Anti-racist practice"
-    - "Life transitions"
-
-
-# ── Therapy section ───────────────────────────────────────────
+    - Perinatal mental health
+    - Mood disorders
+    - Psychosis
+    - Anxiety
+    - OCD
+    - Perfectionism
+    - LGBTQIA+ affirmative
+    - Anti-racist practice
+    - Life transitions
+  credentials:
+    - label: Affiliation
+      value: Boston University
+      sub: Researcher · AMP Lab
+    - label: Practice
+      value: Cambridge Psychology Group
+      sub: Licensed Clinical Psychologist
+    - label: Research
+      value: 30+ Publications
+      sub: Peer-reviewed · Emotion & social connection
+    - label: Writing
+      value: Mental Healthy
+      sub: Newsletter on Substack
 therapy:
-  eyebrow: "Therapy — Boston Area"
-  headline: "Thoughtful, evidence-based therapy for real moments in life."
+  eyebrow: Therapy — Boston Area
+  headline: Thoughtful, collaborative evidence-based therapy for adults.
   body: >-
-    I work with adults navigating mood and anxiety concerns, OCD, psychosis, mental health challenges in pregnancy and postpartum,
-    and major life transitions — including new parents, academics and professionals
-    under intense pressure, and people exploring questions of identity.
+    I work with adults navigating mood and anxiety concerns, OCD, psychosis,
+    mental health challenges in pregnancy and postpartum, and major life
+    transitions — including new parents, academics and professionals under
+    intense pressure, and people exploring questions of identity.
   specialties:
-    - "Mental health challenges in pregnancy and postpartum"
-    - "Depression and mood difficulties"
-    - "Life transitions (new parenthood, career, identity)"
-    - "Anxiety, OCD, and perfectionism"
-    - "Psychosis and serious mental illness"
-    - "Academics, researchers, and high-stress professionals"
+    - Mental health challenges in pregnancy and postpartum
+    - Depression and mood difficulties
+    - Life transitions (new parenthood, career, identity)
+    - Anxiety, OCD, and perfectionism
+    - Psychosis and serious mental illness
+    - Academics, researchers, and high-stress professionals
   card:
-    title: "Ready to get started?"
+    title: Ready to get started?
     body: >-
       I see clients through Cambridge Psychology Group. You can learn more about
       my practice and request an initial consultation on their website.
-    cta_text: "View my CPG profile →"
-    cta_url: "https://cambridgepsych.org/clinicians/jasmine-mote/"
-
-
-# ── Section headings ──────────────────────────────────────────
-# Use <em>word</em> around a word to display it in accent color.
-# Remove <em> tags entirely for plain headings with no color accent.
-# Note: use &amp; instead of & in fields that contain formatting tags.
+    cta_text: View my CPG profile →
+    cta_url: https://cambridgepsych.org/clinicians/jasmine-mote/
 sections:
-  newsletter_heading: "Recent from <em>Mental Healthy</em>"
-  about_heading: "About <em>Jasmine</em>"
-  writing_heading: "Writing &amp; <em>Press</em>"
-  research_heading: "<em>Research</em>"
-
-
-# ── SEO ───────────────────────────────────────────────────────
-# The meta description shown in Google search results and link
-# previews. Keep it under 160 characters.
+  newsletter_heading: Recent from <em>Mental Healthy</em>
+  about_heading: About <em>Jasmine</em>
+  writing_heading: Writing &amp; <em>Press</em>
+  research_heading: <em>Research</em>
 seo:
-  description: "Jasmine Mote is a licensed clinical psychologist, researcher at Boston University, and writer. She sees therapy clients in the Boston area and writes Mental Healthy, a newsletter on the science of mental health for parents."
+  description: >-
+    Jasmine Mote is a licensed clinical psychologist, researcher at Boston
+    University, and writer. She sees therapy clients in the Boston area and
+    writes Mental Healthy, a newsletter on the science of mental health for
+    parents.
